@@ -19,7 +19,11 @@ export {
   readyIdIndexedClientDouble,
   type ScriptedStatements,
 } from "./idIndexedClientDouble.ts";
-export { type VendorStatements, vendorQueryClient } from "./vendorQueryClient.ts";
+export {
+  type VendorStatements,
+  vendorQueryClient,
+  vendorQueryDriver,
+} from "./vendorQueryClient.ts";
 export { routedTestQueryClient } from "./routedTestQueryClient.ts";
 export {
   cloneClickHouseDatabase,
