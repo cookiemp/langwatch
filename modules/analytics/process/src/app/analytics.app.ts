@@ -303,6 +303,8 @@ interface AnalyticsAppDependencies {
   recency: AnalyticsRecencyRepository;
   /** The access model's owner probe and convergence; no-ops where LangWatchQL is unavailable. */
   lwqlProvisioning: LwqlProvisioningOperations;
+  /** The gate every LangWatchQL run passes; the worker stores the access model answer with it. */
+  lwqlPlacement: LangWatchQLPlacementGateService;
   /** A new project's key-map row, written on project's created event; no-op without LangWatchQL. */
   lwqlKeyMap: LwqlKeyMapService;
   /** Pushes a pushed-mode organisation's key map to its own ClickHouse (ADR-200). */
@@ -783,21 +785,22 @@ export class AnalyticsModule
           keyMapModeOf: keyMapModeOfOrganisation,
         })
       : null;
+    const lwqlPlacement = LangWatchQLPlacementGateService.create({
+      placement: setup.repositories.lwqlPlacement,
+      target: lwqlTargetOf({ connection }),
+      accessModel: lwqlAccessModelProbe({ admin, connection }),
+      privateAccessModel: lwqlPrivateAccessModelProbe({
+        router,
+        keyMapModeOf: keyMapModeOfOrganisation,
+        projects: setup.dependencies.projects,
+      }),
+      answers: setup.repositories.lwqlAccessModelAnswer,
+      conflicts: setup.repositories.lwqlKeyMapConflicts,
+      keyMapModeOf: keyMapModeOfOrganisation,
+    });
     const langWatchQL = LangWatchQLServiceClass.create({
       executor: router,
-      placement: LangWatchQLPlacementGateService.create({
-        placement: setup.repositories.lwqlPlacement,
-        target: lwqlTargetOf({ connection }),
-        accessModel: lwqlAccessModelProbe({ admin, connection }),
-        privateAccessModel: lwqlPrivateAccessModelProbe({
-          router,
-          keyMapModeOf: keyMapModeOfOrganisation,
-          projects: setup.dependencies.projects,
-        }),
-        answers: setup.repositories.lwqlAccessModelAnswer,
-        conflicts: setup.repositories.lwqlKeyMapConflicts,
-        keyMapModeOf: keyMapModeOfOrganisation,
-      }),
+      placement: lwqlPlacement,
       database: connection?.database ?? DEFAULT_LWQL_DATABASE,
       hydration,
       judging: setup.channels.judge,
@@ -830,6 +833,7 @@ export class AnalyticsModule
         appFunctionStore: setup.repositories.appFunctionStore,
         recency: setup.repositories.recency,
         lwqlProvisioning,
+        lwqlPlacement,
         lwqlKeyMap: LwqlKeyMapService.create({
           projects: setup.dependencies.projects,
           ...(admin.configured && connection
@@ -940,6 +944,11 @@ export class AnalyticsModule
   /** Who owns the LangWatchQL access model now; the reconvergence watch probes this. */
   probeLwqlAccessModelOwner(): Promise<LwqlAccessModelOwner> {
     return this.#dependencies.lwqlProvisioning.probeOwner();
+  }
+
+  /** Stores the access model's answer for every gate in the fleet; the reconvergence check asks. */
+  refreshLwqlAccessModelAnswer(): Promise<void> {
+    return this.#dependencies.lwqlPlacement.refreshAccessModelAnswer();
   }
 
   /** Re-provisions the access model once a config store released it (SQL mode only). */
