@@ -1,5 +1,25 @@
 # Changelog
 
+## [3.4.0](https://github.com/langwatch/langwatch/compare/typescript-sdk@v3.3.0...typescript-sdk@v3.4.0) (2026-12-23)
+
+
+### Features
+
+* **cli:** langwatch models list, credits and try, with an API-key credits read ([#10895](https://github.com/langwatch/langwatch/issues/10895)) ([a40308f](https://github.com/langwatch/langwatch/commit/a40308f10dc988b6e9574832e370f15998d8ba3f))
+* **gateway:** an install reaches LangWatch Instant, Evals and Judge through its licence ([#10906](https://github.com/langwatch/langwatch/issues/10906)) ([20ef4d4](https://github.com/langwatch/langwatch/commit/20ef4d4080e64ea4f47394eb8169dc2a51bc8f0c))
+* **scenarios:** setup and teardown report what changed ([#10197](https://github.com/langwatch/langwatch/issues/10197)) ([6681c0c](https://github.com/langwatch/langwatch/commit/6681c0c2bee58275701a8537aa60a4af6cc74349))
+* **sdk:** add a models helper for LangWatch models in Python and TypeScript ([#10868](https://github.com/langwatch/langwatch/issues/10868)) ([f71fb58](https://github.com/langwatch/langwatch/commit/f71fb583afaa2751f97ffd9cd324f959f812888d))
+
+
+### Bug Fixes
+
+* **evaluation:** regex preconditions on list fields match as before ([#10921](https://github.com/langwatch/langwatch/issues/10921)) ([530c336](https://github.com/langwatch/langwatch/commit/530c336218c50e0cffe3ac058e4e141b36c3c4af))
+* **evaluators:** model-free evaluators need no default model, taken workflow versions and unusable preconditions are refused ([#10891](https://github.com/langwatch/langwatch/issues/10891)) ([fa4f654](https://github.com/langwatch/langwatch/commit/fa4f65432f6389c271a098cce63ca3a7cd6c9e3a))
+* **model-provider:** stop offering models their provider shut down ([#10959](https://github.com/langwatch/langwatch/issues/10959)) ([720b0d4](https://github.com/langwatch/langwatch/commit/720b0d435e391091154e883407cf1a4948472be2))
+* **sdk-typescript:** record a PII guardrail whose request failed as not passed ([#10934](https://github.com/langwatch/langwatch/issues/10934)) ([74874dc](https://github.com/langwatch/langwatch/commit/74874dcd76d5e401cc8ddcfec8aeac8fd1ae9e2d))
+* **security:** fix CVE-2026-154431, GHSA-2RR7-3R8J-J22F and 18 more (hono, nodemailer, websockets, glob) ([#10889](https://github.com/langwatch/langwatch/issues/10889)) ([719fbaa](https://github.com/langwatch/langwatch/commit/719fbaaac5ce96f700ce09d2188a0b4c940c5a05))
+* **security:** fix hono, nodemailer, websockets and glob advisories ([719fbaa](https://github.com/langwatch/langwatch/commit/719fbaaac5ce96f700ce09d2188a0b4c940c5a05))
+
 ## [3.3.0](https://github.com/langwatch/langwatch/compare/typescript-sdk@v3.2.0...typescript-sdk@v3.3.0) (2026-12-22)
 
 
