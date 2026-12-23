@@ -1,5 +1,34 @@
 # Changelog
 
+## [3.5.0](https://github.com/langwatch/langwatch/compare/mcp-server@v3.4.0...mcp-server@v3.5.0) (2026-12-23)
+
+
+### Features
+
+* **analytics:** span_output, first_user_message and max_tool_repeats app functions for online evaluation variables ([#10569](https://github.com/langwatch/langwatch/issues/10569)) ([c5d9612](https://github.com/langwatch/langwatch/commit/c5d96121f5cb7f43e6269715529eca824abb3acc))
+* **automation:** follow-up actions, Automations page and trace labels for online evaluations ([#10693](https://github.com/langwatch/langwatch/issues/10693)) ([58518d5](https://github.com/langwatch/langwatch/commit/58518d5e65febeb1dc53fb723038d736726ca98e))
+* **automation:** triggers as LangWatchQL statements, micro-batch, value alerts and silent migration ([#10681](https://github.com/langwatch/langwatch/issues/10681)) ([8c9bb55](https://github.com/langwatch/langwatch/commit/8c9bb55f23bcb1125048d0f1969a52d0a75b7b59))
+* **evaluation:** judge online evaluations at conversation level ([#10714](https://github.com/langwatch/langwatch/issues/10714)) ([a889802](https://github.com/langwatch/langwatch/commit/a8898026cff902a5101dd3aaea7c73a736bbb532))
+* **evaluation:** read the evaluate run origin as not online, before anything writes it ([#10568](https://github.com/langwatch/langwatch/issues/10568)) ([e104d92](https://github.com/langwatch/langwatch/commit/e104d9272580d6f3944ac4dd048f4094a885449e))
+* **evaluation:** record result columns on every online evaluation run ([#10491](https://github.com/langwatch/langwatch/issues/10491)) ([c245b18](https://github.com/langwatch/langwatch/commit/c245b18eec330109adafd9e61b437107f7a8d575))
+* **insight:** insight cards act like feed cards, with Langy-written actions, comment, postpone and done ([#10705](https://github.com/langwatch/langwatch/issues/10705)) ([5c32128](https://github.com/langwatch/langwatch/commit/5c3212854ac7ce0ca36727dd183d276fdac8d9ce))
+* **langy:** team Langy scope, membership, team key and read paths (phase 2) ([#10515](https://github.com/langwatch/langwatch/issues/10515)) ([4921c12](https://github.com/langwatch/langwatch/commit/4921c120ea55dce5ed42641e797db2c5f92416e8))
+* **mcp:** platform_list_models and platform_get_credits ([#10896](https://github.com/langwatch/langwatch/issues/10896)) ([d785503](https://github.com/langwatch/langwatch/commit/d7855035404372afa7eca5bfcdbdb23f762e3915))
+* **monitor:** tool called and conversation ended conditions, with trace subqueries cut to the page ([#10683](https://github.com/langwatch/langwatch/issues/10683)) ([9f0cda1](https://github.com/langwatch/langwatch/commit/9f0cda11551a178d3af2b113f123003d2fe858bb))
+* **monitor:** turn on online evaluations from templates ([#10734](https://github.com/langwatch/langwatch/issues/10734)) ([453cd81](https://github.com/langwatch/langwatch/commit/453cd818795f16a5108cd97a410f098068b44c41))
+* **suite:** run a suite's scenarios one at a time ([#10469](https://github.com/langwatch/langwatch/issues/10469)) ([d8b9ded](https://github.com/langwatch/langwatch/commit/d8b9dedfea7bb27054f900676452e2c36acfe86f))
+
+
+### Bug Fixes
+
+* **evaluation:** store and show an absent score or verdict as empty ([#10769](https://github.com/langwatch/langwatch/issues/10769)) ([3120e3a](https://github.com/langwatch/langwatch/commit/3120e3ab2abd7badf9c37a38dd5f55f77b90ec17))
+* **mcp:** send the API key only to the endpoint's own origin on a redirect ([#10977](https://github.com/langwatch/langwatch/issues/10977)) ([6324889](https://github.com/langwatch/langwatch/commit/63248895cc77d8ae82dc489765372a75c548b746))
+* **model-provider:** stop offering models their provider shut down ([#10959](https://github.com/langwatch/langwatch/issues/10959)) ([720b0d4](https://github.com/langwatch/langwatch/commit/720b0d435e391091154e883407cf1a4948472be2))
+* **monitor:** online evaluation editor scope, schedule, variables, query and header ([#10908](https://github.com/langwatch/langwatch/issues/10908)) ([e5fb1ed](https://github.com/langwatch/langwatch/commit/e5fb1ede3ae59c943798e77014ac6b1771ce23fb))
+* **security:** fix 4 urllib3 advisories (urllib3 2.8.1) ([#10649](https://github.com/langwatch/langwatch/issues/10649)) ([7c3f14b](https://github.com/langwatch/langwatch/commit/7c3f14b3e1c63d38f9e3cf2ba0fbc30f3c7ad06d))
+* **security:** fix CVE-2026-142207, CVE-2026-145494, CVE-2026-72848 (pyyaml, hypercorn, langchain-community) ([#10916](https://github.com/langwatch/langwatch/issues/10916)) ([82f1403](https://github.com/langwatch/langwatch/commit/82f1403d22fa0325984661af59b9d472ac68f870))
+* **security:** sprint fixes for 100 advisories (litellm, tar, mysql2, pydantic, go-jose) ([#10725](https://github.com/langwatch/langwatch/issues/10725)) ([c390bbf](https://github.com/langwatch/langwatch/commit/c390bbf2961d82f6077b97bd0ca3f16d84c2760b))
+
 ## [3.4.0](https://github.com/langwatch/langwatch/compare/mcp-server@v3.3.0...mcp-server@v3.4.0) (2026-12-07)
 
 
