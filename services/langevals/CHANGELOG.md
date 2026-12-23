@@ -23,7 +23,6 @@
 * **security:** fix 4 urllib3 advisories (urllib3 2.8.1) ([#10649](https://github.com/langwatch/langwatch/issues/10649)) ([7c3f14b](https://github.com/langwatch/langwatch/commit/7c3f14b3e1c63d38f9e3cf2ba0fbc30f3c7ad06d))
 * **security:** fix CVE-2026-142207, CVE-2026-145494, CVE-2026-72848 (pyyaml, hypercorn, langchain-community) ([#10916](https://github.com/langwatch/langwatch/issues/10916)) ([82f1403](https://github.com/langwatch/langwatch/commit/82f1403d22fa0325984661af59b9d472ac68f870))
 * **security:** fix CVE-2026-154431, GHSA-2RR7-3R8J-J22F and 18 more (hono, nodemailer, websockets, glob) ([#10889](https://github.com/langwatch/langwatch/issues/10889)) ([719fbaa](https://github.com/langwatch/langwatch/commit/719fbaaac5ce96f700ce09d2188a0b4c940c5a05))
-* **security:** fix hono, nodemailer, websockets and glob advisories ([719fbaa](https://github.com/langwatch/langwatch/commit/719fbaaac5ce96f700ce09d2188a0b4c940c5a05))
 * **security:** raise litellm floor to 1.112.2 (GHSA-MR5R-2FFJ-28WP) ([#10418](https://github.com/langwatch/langwatch/issues/10418)) ([0ced6a0](https://github.com/langwatch/langwatch/commit/0ced6a0bc4a46d8253ff0c8d94718f49cca9a874))
 * **security:** sprint fixes for 100 advisories (litellm, tar, mysql2, pydantic, go-jose) ([#10725](https://github.com/langwatch/langwatch/issues/10725)) ([c390bbf](https://github.com/langwatch/langwatch/commit/c390bbf2961d82f6077b97bd0ca3f16d84c2760b))
 
