@@ -1,5 +1,29 @@
 # Changelog
 
+## [2.4.0](https://github.com/langwatch/langwatch/compare/python-sdk@v2.3.0...python-sdk@v2.4.0) (2026-12-23)
+
+
+### Features
+
+* **cli:** langwatch models list, credits and try, with an API-key credits read ([#10895](https://github.com/langwatch/langwatch/issues/10895)) ([a40308f](https://github.com/langwatch/langwatch/commit/a40308f10dc988b6e9574832e370f15998d8ba3f))
+* **evaluation:** check and charge online evaluations on the gateway's spend ledger ([#10958](https://github.com/langwatch/langwatch/issues/10958)) ([5c78b25](https://github.com/langwatch/langwatch/commit/5c78b25fa5cd959ee4f34caf47f3f7414ba73d77))
+* **insight:** insight cards act like feed cards, with Langy-written actions, comment, postpone and done ([#10705](https://github.com/langwatch/langwatch/issues/10705)) ([5c32128](https://github.com/langwatch/langwatch/commit/5c3212854ac7ce0ca36727dd183d276fdac8d9ce))
+* **scenarios:** setup and teardown report what changed ([#10197](https://github.com/langwatch/langwatch/issues/10197)) ([6681c0c](https://github.com/langwatch/langwatch/commit/6681c0c2bee58275701a8537aa60a4af6cc74349))
+* **sdk:** add a models helper for LangWatch models in Python and TypeScript ([#10868](https://github.com/langwatch/langwatch/issues/10868)) ([f71fb58](https://github.com/langwatch/langwatch/commit/f71fb583afaa2751f97ffd9cd324f959f812888d))
+
+
+### Bug Fixes
+
+* **evaluation:** a PII guardrail that could not run never answers passed ([#10888](https://github.com/langwatch/langwatch/issues/10888)) ([4edc80c](https://github.com/langwatch/langwatch/commit/4edc80c4aeaeba24d46c2f4a2b7a6dcead4f132e))
+* **evaluation:** answer a plain JSON evaluate call with a named 504 before the edge proxy cuts it ([#10862](https://github.com/langwatch/langwatch/issues/10862)) ([260c2de](https://github.com/langwatch/langwatch/commit/260c2deff7b5360c2ad728961ee463e364449365))
+* **model-provider:** stop offering models their provider shut down ([#10959](https://github.com/langwatch/langwatch/issues/10959)) ([720b0d4](https://github.com/langwatch/langwatch/commit/720b0d435e391091154e883407cf1a4948472be2))
+* **security:** fix CVE-2026-142207, CVE-2026-145494, CVE-2026-72848 (pyyaml, hypercorn, langchain-community) ([#10916](https://github.com/langwatch/langwatch/issues/10916)) ([82f1403](https://github.com/langwatch/langwatch/commit/82f1403d22fa0325984661af59b9d472ac68f870))
+
+
+### Documentation
+
+* **evaluation:** say when caps and budgets stop online evaluations ([#10971](https://github.com/langwatch/langwatch/issues/10971)) ([c0c734c](https://github.com/langwatch/langwatch/commit/c0c734c57abc3d0502fcb67a5baf193eafa1732b))
+
 ## [2.3.0](https://github.com/langwatch/langwatch/compare/python-sdk@v2.2.0...python-sdk@v2.3.0) (2026-12-22)
 
 
