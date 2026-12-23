@@ -18,7 +18,6 @@
 * **model-provider:** stop offering models their provider shut down ([#10959](https://github.com/langwatch/langwatch/issues/10959)) ([720b0d4](https://github.com/langwatch/langwatch/commit/720b0d435e391091154e883407cf1a4948472be2))
 * **sdk-typescript:** record a PII guardrail whose request failed as not passed ([#10934](https://github.com/langwatch/langwatch/issues/10934)) ([74874dc](https://github.com/langwatch/langwatch/commit/74874dcd76d5e401cc8ddcfec8aeac8fd1ae9e2d))
 * **security:** fix CVE-2026-154431, GHSA-2RR7-3R8J-J22F and 18 more (hono, nodemailer, websockets, glob) ([#10889](https://github.com/langwatch/langwatch/issues/10889)) ([719fbaa](https://github.com/langwatch/langwatch/commit/719fbaaac5ce96f700ce09d2188a0b4c940c5a05))
-* **security:** fix hono, nodemailer, websockets and glob advisories ([719fbaa](https://github.com/langwatch/langwatch/commit/719fbaaac5ce96f700ce09d2188a0b4c940c5a05))
 
 ## [3.3.0](https://github.com/langwatch/langwatch/compare/typescript-sdk@v3.2.0...typescript-sdk@v3.3.0) (2026-12-22)
 
